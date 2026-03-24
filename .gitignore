@@ -1,0 +1,49 @@
+# # Virtual environment
+# myenv/
+# venv/
+# env/
+
+# # Environment variables - NEVER push this
+# backend/.env
+
+# # Python cache
+# __pycache__/
+# *.pyc
+# *.pyo
+# *.pyd
+
+# # ChromaDB local storage
+# chroma/
+# *.sqlite3
+
+# # VS Code
+# .vscode/
+
+# # Windows
+# Thumbs.db
+# desktop.ini
+# Virtual environment
+myenv/
+venv/
+env/
+
+# Environment variables - NEVER push this
+backend/.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ChromaDB local storage
+chroma/
+*.sqlite3
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
